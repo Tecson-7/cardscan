@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CardScan — Visiting card to contact in seconds</title>
+<meta name="description" content="CardScan turns visiting cards into phone contacts in seconds. Point your camera, check the details, save. Works offline — free for Android." />
+<meta property="og:title" content="CardScan — Visiting card to contact in seconds" />
+<meta property="og:description" content="Scan a visiting card and save it to your contacts in seconds. Free for Android." />
+<style>
+.lg{display:inline-block;flex:none;background:url(data:image/png;base64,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) center/cover no-repeat;}
+:root {
+--bg: #111111;
+--card: #1c1c1c;
+--card2: #262626;
+--line: #2e2e2e;
+--text: #f2f2f2;
+--muted: #9a9a9a;
+--dark: #141414;
+--grad: radial-gradient(circle at 95% 0%, #e8ed9a 0%, transparent 55%),
+radial-gradient(circle at 55% 105%, #c9caf2 0%, transparent 60%),
+radial-gradient(circle at 0% 35%, #bcc8b8 0%, transparent 55%),
+#d3d6d2;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+background: var(--bg);
+color: var(--text);
+line-height: 1.5;
+-webkit-font-smoothing: antialiased;
+}
+a { color: inherit; text-decoration: none; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 22px; }
+nav { display: flex; align-items: center; justify-content: space-between; padding: 22px 0; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 20px; color: var(--dark); }
+.brand .lg { width: 38px; height: 38px; }
+.nav-link { background: var(--dark); color: var(--text); padding: 10px 20px; border-radius: 999px; font-size: 14px; font-weight: 600; }
+.hero { background: var(--grad); border-radius: 0 0 40px 40px; color: var(--dark); padding-bottom: 64px; overflow: hidden; }
+.hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 40px; align-items: center; padding-top: 40px; }
+h1 { font-size: clamp(40px, 6vw, 66px); line-height: 1.04; letter-spacing: -1.5px; }
+h1 .light { font-weight: 300; display: block; }
+h1 .bold { font-weight: 800; display: block; }
+.lead { font-size: 18px; color: #333; margin: 22px 0 32px; max-width: 460px; }
+.cta-row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+.btn-main {
+display: inline-flex; align-items: center; gap: 14px;
+background: var(--dark); color: var(--text);
+padding: 16px 26px 16px 18px; border-radius: 22px;
+transition: transform .15s ease;
+}
+.btn-main:hover { transform: translateY(-2px); }
+.btn-main .ic { width: 44px; height: 44px; border-radius: 50%; background: var(--grad); display: grid; place-items: center; }
+.btn-main small { display: block; color: #bdbdbd; font-size: 12px; }
+.btn-main strong { font-size: 19px; }
+.meta { font-size: 13px; color: #444; }
+.phone {
+width: 280px; margin: 0 auto; background: #000; border-radius: 42px; padding: 11px;
+box-shadow: 0 40px 80px rgba(0,0,0,.35);
+}
+.screen { background: var(--bg); border-radius: 32px; overflow: hidden; height: 480px; }
+.s-hero { background: var(--grad); padding: 26px 16px 16px; border-radius: 0 0 26px 26px; }
+.s-brand { display: flex; align-items: center; gap: 7px; font-weight: 800; font-size: 14px; color: var(--dark); }
+.s-brand .lg { width: 24px; height: 24px; }
+.s-title { color: var(--dark); font-size: 25px; line-height: 1.1; margin: 22px 0 16px; }
+.s-title b { display: block; }
+.s-title span { font-weight: 300; }
+.s-cam { background: var(--dark); border-radius: 20px; padding: 18px 14px; display: flex; align-items: center; gap: 12px; }
+.s-cam .ic { width: 52px; height: 52px; border-radius: 50%; background: var(--grad); display: grid; place-items: center; }
+.s-small { font-size: 10px; color: #bdbdbd; }
+.s-big { font-size: 19px; font-weight: 700; color: var(--text); }
+.s-body { padding: 14px 16px; }
+.s-gal { background: var(--card); border-radius: 20px; padding: 16px 14px; display: flex; align-items: center; gap: 12px; }
+.s-gal .ic { width: 46px; height: 46px; border-radius: 50%; background: var(--card2); display: grid; place-items: center; }
+.s-row { border: 1px solid var(--line); border-radius: 18px; padding: 12px 14px; margin-top: 10px; font-size: 12px; color: #cfcfcf; display: flex; justify-content: space-between; }
+section { padding: 88px 0 0; }
+.eyebrow { color: var(--muted); font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 10px; }
+h2 { font-size: clamp(30px, 4vw, 44px); font-weight: 300; letter-spacing: -0.8px; line-height: 1.1; }
+h2 b { font-weight: 700; }
+.features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 36px; }
+.feature { background: var(--card); border-radius: 26px; padding: 26px; }
+.feature .ic { width: 46px; height: 46px; border-radius: 50%; border: 1.5px solid var(--text); display: grid; place-items: center; margin-bottom: 40px; font-size: 18px; }
+.feature small { color: var(--muted); font-size: 13px; }
+.feature h3 { font-size: 22px; font-weight: 600; margin: 2px 0 8px; }
+.feature p { color: var(--muted); font-size: 15px; }
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 36px; }
+.step { border: 1px solid var(--line); border-radius: 26px; padding: 26px; }
+.step .n { font-size: 13px; color: var(--dark); background: var(--grad); width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; margin-bottom: 18px; }
+.step h3 { font-size: 18px; font-weight: 600; margin-bottom: 6px; }
+.step p { color: var(--muted); font-size: 14px; }
+.final { margin-top: 88px; background: var(--grad); border-radius: 34px; padding: 48px 36px; color: var(--dark); display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+.final h2 { color: var(--dark); }
+footer { padding: 40px 0 48px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; color: var(--muted); font-size: 14px; }
+footer a:hover { color: var(--text); }
+@media (max-width: 820px) {
+.hero-grid { grid-template-columns: 1fr; }
+.features, .steps { grid-template-columns: 1fr; }
+.feature .ic { margin-bottom: 22px; }
+.final { padding: 36px 24px; }
+}
+</style>
+</head>
+<body>
+<header class="hero">
+<div class="wrap">
+<nav>
+<a class="brand" href="#"><span class="lg"></span>CardScan</a>
+<a class="nav-link" href="#download">Download</a>
+</nav>
+<div class="hero-grid">
+<div>
+<h1><span class="light">Visiting cards,</span><span class="bold">saved in seconds.</span></h1>
+<p class="lead">Point your camera at a business card. CardScan reads the name, number, email and address — you tap save. No typing.</p>
+<div class="cta-row" id="download">
+<a class="btn-main" href="https://github.com/Tecson-7/cardscan/releases/latest/download/CardScan.apk">
+<span class="ic">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12"/><path d="m6 11 6 6 6-6"/><path d="M5 20h14"/></svg>
+</span>
+<span><small>Free download for</small><strong>Android</strong></span>
+</a>
+<span class="meta">Version 1.0 · Android 8+</span>
+</div>
+</div>
+<div class="phone" aria-hidden="true">
+<div class="screen">
+<div class="s-hero">
+<div class="s-brand"><span class="lg"></span>CardScan</div>
+<div class="s-title"><span>Scan a</span><b>visiting card</b></div>
+<div class="s-cam">
+<div class="ic">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+</div>
+<div style="flex:1"><div class="s-small">Scan with</div><div class="s-big">Camera</div></div>
+<span style="color:#f2f2f2">→</span>
+</div>
+</div>
+<div class="s-body">
+<div class="s-gal">
+<div class="ic">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f2f2f2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="16" cy="8" r="1.6"/><path d="m3 17 5-5 4 4 3-3 6 6"/></svg>
+</div>
+<div style="flex:1"><div class="s-small" style="color:#9a9a9a">Import from</div><div class="s-big" style="font-size:16px;font-weight:600">Gallery</div></div>
+<span style="color:#f2f2f2">→</span>
+</div>
+<div class="s-row"><span>Open Contacts</span><span>→</span></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<main class="wrap">
+<section>
+<p class="eyebrow">Why CardScan</p>
+<h2>Less typing. <b>More contacts.</b></h2>
+<div class="features">
+<div class="feature">
+<div class="ic">⚡</div>
+<small>Fast</small>
+<h3>One tap to scan</h3>
+<p>Name, job title, company, phone numbers, email, website and address — filled in automatically.</p>
+</div>
+<div class="feature">
+<div class="ic">🔒</div>
+<small>Private</small>
+<h3>Stays on your phone</h3>
+<p>Cards are read on your device. No account, no uploads, no ads. Works even without internet.</p>
+</div>
+<div class="feature">
+<div class="ic">✎</div>
+<small>Accurate</small>
+<h3>Check before saving</h3>
+<p>Review every detail and fix anything in a second, then save straight to your phone's Contacts.</p>
+</div>
+</div>
+</section>
+<section>
+<p class="eyebrow">How it works</p>
+<h2>Card to contact <b>in three steps.</b></h2>
+<div class="steps">
+<div class="step"><div class="n">1</div><h3>Snap the card</h3><p>Use your camera, or pick a photo you already have.</p></div>
+<div class="step"><div class="n">2</div><h3>Check the details</h3><p>CardScan fills in every field. Edit anything that needs it.</p></div>
+<div class="step"><div class="n">3</div><h3>Save</h3><p>The contact goes straight into your phone, ready to call or message.</p></div>
+</div>
+</section>
+<div class="final">
+<h2>Ready to stop <b>typing contacts?</b></h2>
+<a class="btn-main" href="https://github.com/Tecson-7/cardscan/releases/latest/download/CardScan.apk">
+<span class="ic">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12"/><path d="m6 11 6 6 6-6"/><path d="M5 20h14"/></svg>
+</span>
+<span><small>Free download for</small><strong>Android</strong></span>
+</a>
+</div>
+<footer>
+<span>© 2026 CardScan</span>
+<span><a href="privacy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="https://github.com/Tecson-7/cardscan/issues">Contact</a></span>
+</footer>
+</main>
+</body>
+</html>
